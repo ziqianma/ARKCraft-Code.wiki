@@ -12,6 +12,7 @@ Some have potions you get for a few seconds when you eat them. Some are also use
 You get raw meat when you kill animals like the Dodo or Raptor. These are the types:
 * Raw Porkchop  
 * Raw Primemeat  
+
 You can cook the above in the furnace to get:  
 * Cooked Porkchop
 * Cooked Primemeat
