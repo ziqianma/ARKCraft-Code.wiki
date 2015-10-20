@@ -1,20 +1,22 @@
-## Cloth Armor
+## Cloth Armor  
 Cloth armor is made in the player's crafting GUI from Fiber and Hide.
-### Recipes:
+### Recipes:  
 * Cloth Shirt - 40 fiber
 * Cloth Pants - 50 fiber
 * Cloth Hat - 10 fiber and 4 Hide
 * Cloth Boots - 25 fiber and 6 Hide
-## Hide Armor
+
+## Hide Armor  
 Hide armor is made in the player's crafting GUI from Fiber and Hide.
-### Recipes:
+### Recipes:  
 * Hide Shirt - 8 fiber and 20 hide
 * Hide Pants - 10 fiber and 25 hide
 * Hide Hat - 6 fiber and 15 Hide
 * Hide Boots - 5 fiber and 12 Hide
-## Chitin Armor
+
+## Chitin Armor  
 Chitin armor is made in the Smithy from Fiber, Hide, and Chitin.
-### Recipes:
+### Recipes:  
 * Chitin Chestpiece - 4 fiber, 10 hide, and 20 chitin
 * Chitin Pants - 5 fiber, 12 hide, and 25 chitin
 * Chitin Hat - 3 fiber, 7 hide, and 15 chitin
