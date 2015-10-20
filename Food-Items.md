@@ -7,6 +7,7 @@ You pick berries from bushes that grow just about everywhere. These are the berr
 * Stimberry  
 * Tintoberry  
 Some have potions you get for a few seconds when you eat them. Some are also used in recipes.  
+
 ## Meat  
 You get raw meat when you kill animals like the Dodo or Raptor. These are the types:
 * Raw Porkchop  
