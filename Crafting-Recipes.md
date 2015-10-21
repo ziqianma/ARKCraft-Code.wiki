@@ -4,8 +4,7 @@ These all use what we will call ARKCraft recipes. They are shapeless (no particu
 
 ## Smithy
 * [Pike](https://github.com/SolarCactus/ARKCraft-Code/wiki/Weapons#pike) - 10 Iron Ingot, 10 Wood blocks, and 20 Hide  
-* Chitin Chestpiece - 20 Chitin, 10 Hide, and 4 Fiber
-* Chitin 
+* Chitin Armor - The Helmet, Chestpiece, Leggings, and Boot recipes are [here](https://github.com/SolarCactus/ARKCraft-Code/wiki/Armor#recipes).   
 
 ## Mortar and Pestle
 
