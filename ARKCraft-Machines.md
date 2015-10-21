@@ -1,0 +1,11 @@
+We have added different types of machines to ARKCraft. Machine is used in the broad sense here of something that you put something into and produces an output.
+
+These typically have a GUI that you use to interact with the machine. GUIs are opened by right clicking on the machine. Many have an inventory where you can move items from the player inventory into the machine. Some slots only accept specific types of items. Progress of the machine is often indicated with tooltips that you will see when you put your mouse pointer over various elements of the machine.
+
+The types in the game include:
+
+## Crop Plot  
+You can grow any of the [berries](https://github.com/SolarCactus/ARKCraft-Code/wiki/Food-Items#berries) in the game in the crop plot. First you put water and either feces or fertilizer in the crop plot. Then you put a berry in. It goes through 5 stages of growth and then begins producing berries as long as there is water and either feces or fertilizer which are slowly being consumed.
+
+## Compost Bin  
+You place feces and thatch into this and it produces fertilizer that you can use in the Crop Plot.
