@@ -4,7 +4,7 @@ You pick berries from bushes that grow just about everywhere. These are the berr
 * Azulberry  
 * Mejoberry  
 * Narcoberry - Used to make narcotic in the Mortar and Pestle.  
-* Stimberry  
+* Stimberry - WIP  
 * Tintoberry  
 Some have potions you get for a few seconds when you eat them. Some are also used in recipes.  
 
