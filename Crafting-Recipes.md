@@ -17,8 +17,11 @@ These all use what we will call ARKCraft recipes. They are shapeless (no particu
 * Gun Powder - 1 Stone block and 1 Narcoberry (WIP)
 
 ## Player's built-in Crafting (WIP - not available yet)
-* Spear - 2 Flint, 8 Wood blocks, and 12 Fiber  
-* Sling Shot - 1 Hide, 5 Wood blocks, and 20 Fiber  
+* Compost Bin - 50 Planks (Wood?), 15 Thatch, and 12 Fiber
+* Crop Plot - 20 Wood, 10 Thatch, 15 Fiber, and 25 Cobblestone
+* Sling Shot - 1 Hide, 5 Wood, and 20 Fiber  
+* Spear - 2 Flint, 8 Wood, and 12 Fiber  
+* Spyglass - 5 Wood, 10 Hide, 10 Fiber, and 2 Diamond
 * Mortar and Pestle - 65 Cobblestone blocks, and 15 Hide
 * Smithy - 5 Iron Ingot, 50 Cobblestone blocks, 30 wood, and 20 Hide
 * Tranq Arrow - 1 Stone arrow and 1 Narcotic
