@@ -1,5 +1,7 @@
 Welcome to the ARKCraft wiki! This is a work in progress, so feel free to contact us about anything that seems inaccurate or incomplete. You can see all the know issues or write an issue [here](https://github.com/SolarCactus/ARKCraft-Code/issues).
 
+Items that are not complete yet will have this: WIP
+
 ## What is ARKCraft?
 ***
 See the Minecraft WIP forum page for a description:
