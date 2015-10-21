@@ -5,14 +5,22 @@ These all use what we will call ARKCraft recipes. They are shapeless (no particu
 ## Smithy
 * [Pike](https://github.com/SolarCactus/ARKCraft-Code/wiki/Weapons#pike) - 10 Iron Ingot, 10 Wood blocks, and 20 Hide  
 * Chitin Armor - The Helmet, Chestpiece, Leggings, and Boot recipes are [here](https://github.com/SolarCactus/ARKCraft-Code/wiki/Armor#recipes).   
+* Small Saddle - 15 Hide, 10 Iron Ingot, and 15 Fiber
+* Medium Saddle - 48 Hide, 32 Iron Ingot, 32 Fiber, and 1 Diamond
+* Large Saddle - 32 Chitin, 16 Iron Ingot, 32 Fiber, and 4 Diamond  
+* Explosive Ball - 3 Iron Ingot and 4 Gunpowder
+* Tranq Gun - 7 Iron Ingot, 10 Oak Planks, and 35 Fiber
+* Crossbow - 7 Iron Ingot, 10 Oak Planks, and 35 Fiber
 
-## Mortar and Pestle
+## Mortar and Pestle  
+* Narcotics - 1 Wooden bowl and 1 Narcoberry  
+* Gun Powder - 1 Stone block and 1 Narcoberry (WIP)
 
 ## Player's built-in Crafting (WIP - not available yet)
 * Spear - 2 Flint, 8 Wood blocks, and 12 Fiber  
 * Sling Shot - 1 Hide, 5 Wood blocks, and 20 Fiber  
 * Mortar and Pestle - 65 Cobblestone blocks, and 15 Hide
 * Smithy - 5 Iron Ingot, 50 Cobblestone blocks, 30 wood, and 20 Hide
-* 
+* Tranq Arrow - 1 Stone arrow and 1 Narcotic
 
 ## Crafting Table
