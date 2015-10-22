@@ -5,3 +5,5 @@ First you need to knock them unconscious with TBD. You then right click on them 
 After they are tamed, some can have saddles added. All can carry stuff for you in their inventory and can be commanded to follow you.
 
 If you are in creative mode you can right click on a dino with their favorite food and they will have a random chance of becoming tamed.
+
+TODO: Describe how you tame Dodo
