@@ -14,6 +14,14 @@ Hide armor is made in the player's crafting GUI from Fiber and Hide.
 * Hide Hat - 6 fiber and 15 Hide
 * Hide Boots - 5 fiber and 12 Hide
 
+## Bone Armor  
+Bone armor is made in the player's crafting GUI from Fiber and Bone.
+### Recipes (WIP: built-in player crafting):  
+* Bone Shirt - 8 fiber and 20 bone
+* Bone Pants - 10 fiber and 25 bone
+* Bone Hat - 6 fiber and 15 bone
+* Bone Boots - 5 fiber and 12 bone
+
 ## Chitin Armor (WIP: Smithy, but currently crafting table)  
 Chitin armor is made in the Smithy from Fiber, Hide, and Chitin.
 ### Recipes:  
