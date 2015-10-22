@@ -30,3 +30,6 @@ Drops from trees when harvested with either a pick or axe. You will get more whe
 ### Dodo bag
 A Dodo when tamed will have a bag that indicates it has been tamed and has a small inventory.
 
+### Dossier
+You get this TBD. It contains similar information as this wiki.
+
