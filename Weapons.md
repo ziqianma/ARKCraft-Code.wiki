@@ -3,6 +3,9 @@ Not sure which of these work, so for now, they are all WIP (will update this lat
 ## Pike
 Can't be thrown. Is an effective melee weapon, similar to a sword.
 
+## Scope  
+Not exactly a weapon, but is used when fighting dinosaurs to look for them in the distance.
+
 ## Spear  
 A throwable weapon, I assume.
 
