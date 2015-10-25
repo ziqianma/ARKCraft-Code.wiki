@@ -10,9 +10,12 @@ You can grow any of the [berries](https://github.com/SolarCactus/ARKCraft-Code/w
 ## Compost Bin  
 You place feces and thatch into this and it produces fertilizer that you can use in the Crop Plot.
 
-## Smithy  
-You select a "blueprint" and then you can either craft one item by clicking on the blueprint or craft as many as possible from the inventory in the smithy by pressing the "Craft All" button. A tooltip on the button shows you how many of the selected item can be crafted. The Smithy recipes are listed here.
-
 ## Mortar and Pestle  
 You select a "blueprint" and then craft the item from the Mortar and Pestle inventory by pressing "Craft All".
+
+## Player Built-in Crafting  
+You open a GUI to craft some items by pressing "I". You can click on a "blueprint" and the item will be crafted if you have put enough items into the crafting inventory. The crafting inventory is an extra inventory you have that is right below the blueprints. This inventory is in addition to the normal player inventory. Items you craft in here are also placed there, so you must either have a slot empty or a slot with room for one more of the same item, in order to craft a new item.
+
+## Smithy  
+You select a "blueprint" and then you can either craft one item by clicking on the blueprint or craft as many as possible from the inventory in the smithy by pressing the "Craft All" button. A tooltip on the button shows you how many of the selected item can be crafted. The Smithy recipes are listed here.
 
