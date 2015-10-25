@@ -16,8 +16,9 @@ These all use what we will call ARKCraft recipes. They are shapeless (no particu
 * Narcotics - 1 Wooden bowl and 1 Narcoberry  
 * Gun Powder - 1 Stone block and 1 Narcoberry (WIP)
 
-## Player's built-in Crafting (WIP - not available yet)
-* Compost Bin - 50 Planks (Wood?), 15 Thatch, and 12 Fiber
+## Player's built-in Crafting
+Note, if wood is included, use a log of any type wood
+* Compost Bin - 50 Wood, 15 Thatch, and 12 Fiber
 * Crop Plot - 20 Wood, 10 Thatch, 15 Fiber, and 25 Cobblestone
 * Sling Shot - 1 Hide, 5 Wood, and 20 Fiber  
 * Spear - 2 Flint, 8 Wood, and 12 Fiber  
