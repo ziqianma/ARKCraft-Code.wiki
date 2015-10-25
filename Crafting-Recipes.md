@@ -2,7 +2,7 @@ Most items in the game have a recipe. They are crafted in various ways, which ar
 
 These all use what we will call ARKCraft recipes. They are shapeless (no particular order needed), and can include up to one full stack of one of the items in the recipe. Unlike vanilla Minecraft recipes where each slot can have at most one item with quantity 1 in it.
 
-Note, if wood is included, use a log of any type wood  
+Note: If wood is included, use a log of any type wood  
 
 ## Smithy
 * [Pike](https://github.com/SolarCactus/ARKCraft-Code/wiki/Weapons#pike) - 10 Iron Ingot, 10 Wood blocks, and 20 Hide  
