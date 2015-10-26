@@ -4,7 +4,7 @@ There are three main types added, passive (will not attack or defend themselves)
 The creatures (Mobs) in ARKCraft also have a few other possible attributes:
 * Tameable - some can be tamed, some not. If they can be tamed, they will have an inventory where you place items for taming them.
 * Tamed - Once tamed, they have a larger inventory where you can store items. If the dino is killed, you will get a random selection of the items in inventory will be dropped.
-* Rideable - some you can put a saddle on if they are tamable. You can then ride them with the saddle. You place the saddle in the slot in their inventory to saddle the dino.
+* Rideable - some you can put a saddle on if they are tamable. You can then ride them with the saddle. To saddle them, you place the saddle in the saddle slot in their inventory.
 
 ## Passive  
 ***
