@@ -26,6 +26,7 @@ Note: If wood is included, use a log of any type wood
 * Spyglass - 5 Wood, 10 Hide, 10 Fiber, and 2 Diamond
 * Mortar and Pestle - 65 Cobblestone blocks, and 15 Hide
 * Smithy - 5 Iron Ingot, 50 Cobblestone blocks, 30 wood, and 20 Hide
+* Stone Arrow - 2 Thatch, 1 Fiber, and 1 Flint
 * Tranq Arrow - 1 Stone arrow and 1 Narcotic
 
 ## Crafting Table
