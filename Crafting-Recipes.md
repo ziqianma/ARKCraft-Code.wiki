@@ -11,6 +11,7 @@ Note: If wood is included, use a log of any type wood
 * Medium Saddle - 48 Hide, 32 Iron Ingot, 32 Fiber, and 1 Diamond
 * Large Saddle - 32 Chitin, 16 Iron Ingot, 32 Fiber, and 4 Diamond  
 * Explosive Ball - 3 Iron Ingot and 4 Gunpowder
+* Simple Pistol - 60 Iron Ingot, 5 Wood, and 15 Hide
 * Tranq Gun - 7 Iron Ingot, 10 Wood, and 35 Fiber
 * Crossbow - 7 Iron Ingot, 10 Wood, and 35 Fiber
 
